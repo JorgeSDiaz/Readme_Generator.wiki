@@ -15,7 +15,7 @@ Una aplicación que permite a los usuarios crear y editar archivos Markdown (.md
 ## Tecnologías
 
 - **Back-end:** Python con FastAPI.
-- **Front-end:** Angular con Angular Material.
+- **Front-end:** Angular con PrimeNg.
 
 ## Detalles del Proyecto
 
@@ -47,7 +47,7 @@ Una aplicación que permite a los usuarios crear y editar archivos Markdown (.md
     - Implementar endpoints para la gestión de archivos, autenticación y funcionalidades de edición.
 
 2. **Front-end**
-    - Utilizar Angular junto con Angular Material para la construcción de la interfaz de usuario.
+    - Utilizar Angular junto con PrimeNg para la construcción de la interfaz de usuario.
     - Implementar componentes para la edición de Markdown, previsualización en tiempo real, y gestión de secciones.
 
 ## Consideraciones Adicionales
@@ -69,7 +69,7 @@ Una aplicación que permite a los usuarios crear y editar archivos Markdown (.md
         - Comenzar con la configuración básica de FastAPI.
         - Implementar las funcionalidades una por una, verificando que cada una funcione correctamente antes de avanzar.
     - **Frontend:**
-        - Configurar Angular y Angular Material.
+        - Configurar Angular y PrimeNg.
         - Desarrollar la interfaz comenzando por las partes esenciales (edición de Markdown) y añadiendo gradualmente otras funcionalidades.
 
 3. **Pruebas**
