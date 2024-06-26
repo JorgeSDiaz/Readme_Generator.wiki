@@ -88,10 +88,6 @@ Una aplicación que permite a los usuarios crear y editar archivos Markdown (.md
 
 ### Anexos
 
-- **Diagrama de Arquitectura Simplificado**
-- **Especificaciones Básicas de la API**
-- **Guía de Estilo de Código y Buenas Prácticas**
-
 ---
 
 Este documento será actualizado conforme avance el desarrollo del proyecto y se identifiquen nuevos requisitos o ajustes necesarios.
