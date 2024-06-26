@@ -87,6 +87,8 @@ Una aplicación que permite a los usuarios crear y editar archivos Markdown (.md
 ---
 
 ### Anexos
+- Diagrama de Componentes
+![Diagrama de Componentes RG drawio](https://github.com/JorgeSDiaz/Readme_Generator/assets/74196015/29f4c7b7-8f61-4817-be49-90a575d118cf)
 
 ---
 
